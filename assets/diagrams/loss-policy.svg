@@ -2,58 +2,58 @@
   <title id="loss-title">Melkor conversion loss policy</title>
   <desc id="loss-description">Four loss severities control conversion. Severe loss requires exact approval. Fatal loss stops with exit code 4. The registry has 31 stable codes.</desc>
   <style>
-    text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #c9d1d9; }
-    .h1 { font-size: 14px; fill: #e6edf3; letter-spacing: 2.5px; }
-    .h2 { font-size: 11px; fill: #8b949e; letter-spacing: 2px; }
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #D2DEE6; }
+    .h1 { font-size: 14px; fill: #FAF8F2; letter-spacing: 2.5px; }
+    .h2 { font-size: 11px; fill: #94A8B8; letter-spacing: 2px; }
     .sev { font-size: 13px; letter-spacing: 2px; }
-    .node { font-size: 12px; fill: #e6edf3; }
-    .sub { font-size: 10px; fill: #8b949e; }
-    .code { font-size: 8.5px; fill: #c9d1d9; }
+    .node { font-size: 12px; fill: #FAF8F2; }
+    .sub { font-size: 10px; fill: #94A8B8; }
+    .code { font-size: 8.5px; fill: #D2DEE6; }
   </style>
 
-  <rect x="0.5" y="0.5" width="959" height="649" rx="16" fill="#0d1117" stroke="#2b333d"/>
+  <rect x="0.5" y="0.5" width="959" height="649" rx="16" fill="#0D1826" stroke="#2C435D"/>
   <text class="h1" x="40" y="44">MELKOR &#183; CONVERSION LOSS POLICY</text>
   <text class="h2" x="40" y="64">EACH SUCCESS INCLUDES A COMPLETE LOSS REPORT</text>
-  <circle cx="906" cy="40" r="5" fill="#fb923c"/>
-  <circle cx="888" cy="40" r="5" fill="#34d399"/>
-  <circle cx="870" cy="40" r="5" fill="#a78bfa"/>
+  <circle cx="906" cy="40" r="5" fill="#D99466"/>
+  <circle cx="888" cy="40" r="5" fill="#4EC6C2"/>
+  <circle cx="870" cy="40" r="5" fill="#A99BE0"/>
 
   <g>
-    <rect x="40" y="96" width="205" height="150" rx="10" fill="#161b22" stroke="#34d399" stroke-width="1.25"/>
-    <rect x="40" y="96" width="205" height="6" rx="3" fill="#34d399"/>
-    <text class="sev" x="64" y="132" fill="#34d399">INFO</text>
+    <rect x="40" y="96" width="205" height="150" rx="10" fill="#142336" stroke="#4EC6C2" stroke-width="1.25"/>
+    <rect x="52" y="96" width="181" height="2.5" rx="1.25" fill="#4EC6C2"/>
+    <text class="sev" x="64" y="132" style="fill:#4EC6C2">INFO</text>
     <text class="sub" x="64" y="158">records representation change</text>
     <text class="sub" x="64" y="176">does not block</text>
     <text class="node" x="64" y="222">continue</text>
   </g>
   <g>
-    <rect x="265" y="96" width="205" height="150" rx="10" fill="#161b22" stroke="#fbbf24" stroke-width="1.25"/>
-    <rect x="265" y="96" width="205" height="6" rx="3" fill="#fbbf24"/>
-    <text class="sev" x="289" y="132" fill="#fbbf24">WARNING</text>
+    <rect x="265" y="96" width="205" height="150" rx="10" fill="#142336" stroke="#E5BA48" stroke-width="1.25"/>
+    <rect x="277" y="96" width="181" height="2.5" rx="1.25" fill="#E5BA48"/>
+    <text class="sev" x="289" y="132" style="fill:#E5BA48">WARNING</text>
     <text class="sub" x="289" y="158">records bounded quality loss</text>
     <text class="sub" x="289" y="176">does not block</text>
     <text class="node" x="289" y="222">continue</text>
   </g>
   <g>
-    <rect x="490" y="96" width="205" height="150" rx="10" fill="#161b22" stroke="#fb923c" stroke-width="1.25"/>
-    <rect x="490" y="96" width="205" height="6" rx="3" fill="#fb923c"/>
-    <text class="sev" x="514" y="132" fill="#fb923c">SEVERE</text>
+    <rect x="490" y="96" width="205" height="150" rx="10" fill="#142336" stroke="#D99466" stroke-width="1.25"/>
+    <rect x="502" y="96" width="181" height="2.5" rx="1.25" fill="#D99466"/>
+    <text class="sev" x="514" y="132" style="fill:#D99466">SEVERE</text>
     <text class="sub" x="514" y="158">blocks by default</text>
     <text class="sub" x="514" y="176">requires the exact code</text>
     <text class="sub" x="514" y="194">--allow-loss LOSS_...</text>
     <text class="node" x="514" y="222">approve or stop</text>
   </g>
   <g>
-    <rect x="715" y="96" width="205" height="150" rx="10" fill="#161b22" stroke="#ef4444" stroke-width="1.25"/>
-    <rect x="715" y="96" width="205" height="6" rx="3" fill="#ef4444"/>
-    <text class="sev" x="739" y="132" fill="#ef4444">FATAL</text>
+    <rect x="715" y="96" width="205" height="150" rx="10" fill="#142336" stroke="#E0867B" stroke-width="1.25"/>
+    <rect x="727" y="96" width="181" height="2.5" rx="1.25" fill="#E0867B"/>
+    <text class="sev" x="739" y="132" style="fill:#E0867B">FATAL</text>
     <text class="sub" x="739" y="158">always blocks</text>
     <text class="sub" x="739" y="176">cannot receive approval</text>
     <text class="node" x="739" y="222">stop &#183; exit 4</text>
   </g>
 
   <g>
-    <rect x="40" y="274" width="880" height="324" rx="12" fill="#10151b" stroke="#2b333d"/>
+    <rect x="40" y="274" width="880" height="324" rx="12" fill="#101E2F" stroke="#2C435D"/>
     <text class="h2" x="64" y="304">31 STABLE LOSS CODES &#183; MACHINE IDENTIFIERS ARE NEVER RECYCLED</text>
     <g class="code">
       <text x="64" y="334">SH_DEGREE_TRUNCATED</text>
