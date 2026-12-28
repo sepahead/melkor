@@ -34,11 +34,13 @@
     {"id": "repository-checks", "when": "any change", "command": "ruff check . --no-unsafe-fixes && python3 tools/verify_third_party.py --check && python3 tools/generate_notices.py --check && python3 tools/check_version_sync.py --check && python3 tools/build_source_bundle.py --check && python3 tools/check_profiles.py && python3 tools/check_claims.py && python3 tools/check_docs_links.py && python3 tools/check_docs_style.py && python3 tests/test_tools.py", "cost": "medium"},
     {"id": "viewer", "when": "viewer/ changes", "command": "cd viewer && npm ci --ignore-scripts && npm audit --audit-level=high && bun run test -- --project=chromium", "cost": "medium"},
     {"id": "agent-index", "when": "agent-index.json or a path it names changes", "command": "python3 scripts/check_agent_index.py", "cost": "fast"},
-    {"id": "diff-hygiene", "when": "any change", "command": "git diff --check", "cost": "fast"}
+    {"id": "diff-hygiene", "when": "any change", "command": "git diff --check", "cost": "fast"},
+    {"id": "zoom-figures", "when": "README.md, a README figure source, assets/zoom.svg or assets/figures/ changes", "command": "python3 -IBS scripts/zoom_figures.py --check", "cost": "fast"}
   ],
   "generated": [
     {"path": "NOTICE", "regenerate": "python3 tools/generate_notices.py --write"},
-    {"path": "THIRD_PARTY_LICENSES.md", "regenerate": "python3 tools/generate_notices.py --write"}
+    {"path": "THIRD_PARTY_LICENSES.md", "regenerate": "python3 tools/generate_notices.py --write"},
+    {"path": "assets/figures/", "regenerate": "python3 scripts/zoom_figures.py --write (needs rsvg-convert and Pillow); README zoom buttons open these opaque PNGs"}
   ],
   "frozen": [
     {"path": "third_party/manifest.lock.json", "reason": "pinned dependency snapshot; change only deliberately and verify with tools/verify_third_party.py --check"},

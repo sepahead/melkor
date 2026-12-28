@@ -89,6 +89,8 @@ See [Canonical semantics](docs/reference/canonical-semantics.md) for the complet
 
 ![PLY, SPZ, glTF, and GLB adapters exchange one validated canonical model. Limits and loss policy guard each conversion.](assets/diagrams/architecture.svg)
 
+<a href="https://raw.githubusercontent.com/sepahead/melkor/main/assets/figures/architecture.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
+
 ## Requirements
 
 Install these tools for a native developer build:
