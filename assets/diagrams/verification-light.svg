@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="verification-title verification-description">
+  <title id="verification-title">Melkor verification surface</title>
+  <desc id="verification-description">The full build registers 39 CTest tests and four fuzz targets. The command-line interface uses ten stable exit codes.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #455666; }
+    .h1 { font-size: 14px; fill: #1F3F60; letter-spacing: 2.5px; font-weight: bold; }
+    .h2 { font-size: 11px; fill: #596A73; letter-spacing: 2px; }
+    .row { font-size: 12px; fill: #2C3E50; }
+    .sub { font-size: 10px; fill: #596A73; }
+    .val { font-size: 11px; fill: #FAF8F2; font-weight: bold; }
+    .code { font-size: 11px; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="959" height="539" rx="16" fill="#F7F3E9" stroke="#D2E0E2"/>
+  <text class="h1" x="40" y="44">MELKOR &#183; VERIFICATION SURFACE</text>
+  <text class="h2" x="40" y="64">39 REGISTERED TESTS &#183; 4 FUZZ TARGETS &#183; ONE EXIT-CODE CONTRACT</text>
+  <circle cx="906" cy="40" r="5" fill="#7E5236"/>
+  <circle cx="888" cy="40" r="5" fill="#1F6968"/>
+  <circle cx="870" cy="40" r="5" fill="#58488A"/>
+
+  <g>
+    <text class="row" x="40" y="112">core + format safety</text>
+    <rect x="320" y="98" width="560" height="20" rx="4" fill="#7E5236"/>
+    <text class="val" x="854" y="112">14</text>
+
+    <text class="row" x="40" y="152">glTF / GLB / KHR</text>
+    <rect x="320" y="138" width="400" height="20" rx="4" fill="#58488A"/>
+    <text class="val" x="694" y="152">10</text>
+
+    <text class="row" x="40" y="192">property + fuzz replay</text>
+    <rect x="320" y="178" width="280" height="20" rx="4" fill="#916400"/>
+    <text class="val" x="580" y="192">7</text>
+
+    <text class="row" x="40" y="232">CLI + Python contracts</text>
+    <rect x="320" y="218" width="320" height="20" rx="4" fill="#1F3F60"/>
+    <text class="val" x="620" y="232">8</text>
+  </g>
+
+  <g>
+    <rect x="40" y="270" width="880" height="86" rx="12" fill="#EFE9DB" stroke="#D2E0E2"/>
+    <text class="h2" x="64" y="300">COVERAGE-GUIDED FUZZING &#183; EACH FIXED CRASH BECOMES A CORPUS ENTRY</text>
+    <rect x="64" y="314" width="190" height="28" rx="14" fill="#FCFBF7" stroke="#7E5236"/>
+    <text class="code" x="88" y="333" style="fill:#7E5236">fuzz_ply</text>
+    <rect x="270" y="314" width="190" height="28" rx="14" fill="#FCFBF7" stroke="#1F6968"/>
+    <text class="code" x="294" y="333" style="fill:#1F6968">fuzz_spz</text>
+    <rect x="476" y="314" width="190" height="28" rx="14" fill="#FCFBF7" stroke="#58488A"/>
+    <text class="code" x="500" y="333" style="fill:#58488A">fuzz_glb</text>
+    <rect x="682" y="314" width="214" height="28" rx="14" fill="#FCFBF7" stroke="#1F3F60"/>
+    <text class="code" x="706" y="333" style="fill:#1F3F60">fuzz_gltf_khr</text>
+  </g>
+
+  <g>
+    <rect x="40" y="376" width="880" height="100" rx="12" fill="#EFE9DB" stroke="#D2E0E2"/>
+    <text class="h2" x="64" y="406">EXIT-CODE CONTRACT &#183; AUTOMATION CAN CLASSIFY EACH FAILURE</text>
+    <g class="code">
+      <text x="64" y="436" style="fill:#1F6968">0 ok</text>
+      <text x="130" y="436" style="fill:#7A5500">1 strict</text>
+      <text x="220" y="436" style="fill:#7A5500">2 bad args</text>
+      <text x="340" y="436" style="fill:#743E37">3 bad data</text>
+      <text x="460" y="436" style="fill:#58488A">4 unsupported</text>
+      <text x="610" y="436" style="fill:#1F3F60">5 io error</text>
+      <text x="730" y="436" style="fill:#7E5236">6 over limit</text>
+      <text x="64" y="460" style="fill:#187052">7 no backend</text>
+      <text x="226" y="460" style="fill:#743E37">8 internal bug</text>
+      <text x="404" y="460" style="fill:#596A73">130 cancelled (128 + SIGINT)</text>
+    </g>
+  </g>
+
+  <text class="sub" x="40" y="516">sources: CMakeLists.txt add_test &#183; src/core/error.cpp exit_code_for &#183; docs/INSPECT.md</text>
+</svg>

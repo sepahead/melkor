@@ -85,7 +85,10 @@ Melkor applies these rules to every native conversion:
 The canonical model uses meters, normalized XYZW quaternions, linear scales, linear opacity, and real spherical harmonics.
 See [Canonical semantics](docs/reference/canonical-semantics.md) for the complete contract.
 
-![PLY, SPZ, glTF, and GLB adapters exchange one validated canonical model. Limits and loss policy guard each conversion.](assets/diagrams/architecture.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/architecture.svg">
+  <img alt="PLY, SPZ, glTF, and GLB adapters exchange one validated canonical model. Limits and loss policy guard each conversion." src="assets/diagrams/architecture-light.svg">
+</picture>
 
 <a href="https://raw.githubusercontent.com/sepahead/melkor/main/assets/figures/architecture.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
 

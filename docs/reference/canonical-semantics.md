@@ -110,7 +110,10 @@ A target override or metadata omission must enter the loss report.
 
 ## Format boundaries
 
-![Supported profiles map their stored values into one canonical Gaussian representation.](../../assets/diagrams/format-matrix.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/diagrams/format-matrix.svg">
+  <img alt="Supported profiles map their stored values into one canonical Gaussian representation." src="../../assets/diagrams/format-matrix-light.svg">
+</picture>
 
 | Profile | Read | Write | Important stored convention |
 |---|---|---|---|

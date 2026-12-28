@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-labelledby="limits-title limits-description">
+  <title id="limits-title">Melkor resource limit profiles</title>
+  <desc id="limits-description">The chart compares five web, desktop, and server limits. Each row uses its own scale and shows exact values.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #455666; }
+    .h1 { font-size: 14px; fill: #1F3F60; letter-spacing: 2.5px; font-weight: bold; }
+    .h2 { font-size: 11px; fill: #596A73; letter-spacing: 2px; }
+    .row { font-size: 12px; fill: #2C3E50; }
+    .sub { font-size: 10px; fill: #596A73; }
+    .val { font-size: 10px; fill: #2C3E50; }
+    .leg { font-size: 10px; letter-spacing: 1.5px; font-weight: bold; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="959" height="619" rx="16" fill="#F7F3E9" stroke="#D2E0E2"/>
+
+  <text class="h1" x="40" y="44">MELKOR &#183; RESOURCE LIMIT PROFILES</text>
+  <text class="h2" x="40" y="64">PROFILE DEFAULTS AND IMPLEMENTATION CEILINGS</text>
+
+  <g class="leg">
+    <rect x="660" y="30" width="10" height="10" rx="2" fill="#1F3F60"/>
+    <text x="676" y="39" style="fill:#1F3F60">WEB</text>
+    <rect x="730" y="30" width="10" height="10" rx="2" fill="#7E5236"/>
+    <text x="746" y="39" style="fill:#7E5236">DESKTOP</text>
+    <rect x="838" y="30" width="10" height="10" rx="2" fill="#1F6968"/>
+    <text x="854" y="39" style="fill:#1F6968">SERVER</text>
+  </g>
+
+  <g>
+    <text class="row" x="40" y="116">max_splats</text>
+    <rect x="280" y="102" width="32" height="12" rx="3" fill="#1F3F60"/>
+    <text class="val" x="320" y="112">8,000,000</text>
+    <rect x="280" y="118" width="100" height="12" rx="3" fill="#7E5236"/>
+    <text class="val" x="388" y="128">25,000,000</text>
+    <rect x="280" y="134" width="600" height="12" rx="3" fill="#1F6968"/>
+    <text class="val" x="772" y="144" style="fill:#FAF8F2" font-weight="bold">150,000,000</text>
+  </g>
+  <line x1="40" y1="164" x2="920" y2="164" stroke="#D2E0E2"/>
+
+  <g>
+    <text class="row" x="40" y="196">max_input_bytes</text>
+    <rect x="280" y="182" width="38" height="12" rx="3" fill="#1F3F60"/>
+    <text class="val" x="326" y="192">2 GiB</text>
+    <rect x="280" y="198" width="75" height="12" rx="3" fill="#7E5236"/>
+    <text class="val" x="363" y="208">4 GiB</text>
+    <rect x="280" y="214" width="600" height="12" rx="3" fill="#1F6968"/>
+    <text class="val" x="830" y="224" style="fill:#FAF8F2" font-weight="bold">32 GiB</text>
+  </g>
+  <line x1="40" y1="244" x2="920" y2="244" stroke="#D2E0E2"/>
+
+  <g>
+    <text class="row" x="40" y="276">max_memory_bytes</text>
+    <rect x="280" y="262" width="38" height="12" rx="3" fill="#1F3F60"/>
+    <text class="val" x="326" y="272">1 GiB</text>
+    <rect x="280" y="278" width="150" height="12" rx="3" fill="#7E5236"/>
+    <text class="val" x="438" y="288">4 GiB</text>
+    <rect x="280" y="294" width="600" height="12" rx="3" fill="#1F6968"/>
+    <text class="val" x="830" y="304" style="fill:#FAF8F2" font-weight="bold">16 GiB</text>
+  </g>
+  <line x1="40" y1="324" x2="920" y2="324" stroke="#D2E0E2"/>
+
+  <g>
+    <text class="row" x="40" y="356">max_temp_bytes</text>
+    <rect x="280" y="342" width="10" height="12" rx="3" fill="#1F3F60"/>
+    <text class="val" x="298" y="352">2 GiB</text>
+    <rect x="280" y="358" width="75" height="12" rx="3" fill="#7E5236"/>
+    <text class="val" x="363" y="368">16 GiB</text>
+    <rect x="280" y="374" width="600" height="12" rx="3" fill="#1F6968"/>
+    <text class="val" x="816" y="384" style="fill:#FAF8F2" font-weight="bold">128 GiB</text>
+  </g>
+  <line x1="40" y1="404" x2="920" y2="404" stroke="#D2E0E2"/>
+
+  <g>
+    <text class="row" x="40" y="436">max_decompression_ratio</text>
+    <rect x="280" y="422" width="60" height="12" rx="3" fill="#1F3F60"/>
+    <text class="val" x="348" y="432">100 : 1</text>
+    <rect x="280" y="438" width="600" height="12" rx="3" fill="#7E5236"/>
+    <text class="val" x="808" y="448" style="fill:#FAF8F2" font-weight="bold">1000 : 1</text>
+    <rect x="280" y="454" width="600" height="12" rx="3" fill="#1F6968"/>
+    <text class="val" x="808" y="464" style="fill:#FAF8F2" font-weight="bold">1000 : 1</text>
+  </g>
+  <line x1="40" y1="484" x2="920" y2="484" stroke="#D2E0E2"/>
+
+  <g>
+    <rect x="40" y="504" width="880" height="66" rx="12" fill="#EFE9DB" stroke="#D2E0E2"/>
+    <text class="sub" x="64" y="530" style="fill:#7A5500;font-weight:bold">HARD CEILINGS NO PROFILE CAN EXCEED</text>
+    <text class="sub" x="64" y="550">splats 4e9 &#183; structural objects 4e9 &#183; scene depth 4096 &#183; zero limit fails validation (MK0202)</text>
+  </g>
+
+  <text class="sub" x="40" y="600">bars use one scale per row &#183; web deadline 60 s &#183; source: src/core/limits.cpp</text>
+</svg>

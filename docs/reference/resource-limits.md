@@ -19,7 +19,10 @@ The context provides:
 Select a profile with `--limits-profile web|desktop|server`.
 The CLI default is `desktop`.
 
-![The web, desktop, and server profiles set bounded byte, count, structure, and execution limits.](../../assets/diagrams/limits-profiles.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/diagrams/limits-profiles.svg">
+  <img alt="The web, desktop, and server profiles set bounded byte, count, structure, and execution limits." src="../../assets/diagrams/limits-profiles-light.svg">
+</picture>
 
 | Limit | web | desktop | server |
 |---|---:|---:|---:|

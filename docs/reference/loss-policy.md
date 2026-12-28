@@ -13,7 +13,10 @@ The report follows [`loss-report-v1`](../../schemas/loss-report-v1.schema.json).
 Use the report only when the command returns exit status zero.
 The command writes human-readable status text to stderr.
 
-![Explicit convert loss policy. Info and warning losses continue. A severe loss requires approval. A fatal loss stops with exit code 4.](../../assets/diagrams/loss-policy.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/diagrams/loss-policy.svg">
+  <img alt="Explicit convert loss policy. Info and warning losses continue. A severe loss requires approval. A fatal loss stops with exit code 4." src="../../assets/diagrams/loss-policy-light.svg">
+</picture>
 
 ## Severities and the policy
 

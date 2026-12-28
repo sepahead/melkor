@@ -1,3 +1,3 @@
 # base: https://raw.githubusercontent.com/sepahead/melkor/main/
 image	height	source	source_sha256
-architecture.png	1344	assets/diagrams/architecture.svg	36418876fac5b2541d2acf5e0e187217f0079363ffd6093a931a0f399aa6efe3
+architecture.png	1344	assets/diagrams/architecture-light.svg	df31688075642dc029d4be7b3c3037a543d150fa9d899ebee7e0416ab559fe32
