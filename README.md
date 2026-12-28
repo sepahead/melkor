@@ -2,8 +2,6 @@
 
 <img src="assets/logo.svg" alt="Melkor: copper-edged twin peaks in a graphite frame, with a slow inspection sweep." width="200" />
 
-[Logo design archive](assets/archive/logos/README.md)
-
 # Melkor
 
 **A bounded toolkit for Gaussian-splat inspection, conversion, and local viewing.**
